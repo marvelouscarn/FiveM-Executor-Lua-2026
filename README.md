@@ -7,7 +7,7 @@
 
 ---
 
-## [![Download Button](https://img.shields.io/badge/DOWNLOAD-FiveM%20Executor%20Lua%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/fivem-executor-lua)
+## [![Download Button](https://img.shields.io/badge/DOWNLOAD-FiveM%20Executor%20Lua%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
@@ -60,14 +60,14 @@
 
 ### Step 1 — Download
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/fivem-executor-lua)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ### Step 2 — Extract
 
 Extract the downloaded archive using the password:
 
 ```
-060806
+68924
 ```
 
 ### Step 3 — Run
